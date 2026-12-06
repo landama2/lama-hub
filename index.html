@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#14161c">
+<meta name="description" content="My apps in one place: launcher and dev dashboard.">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Lama Hub">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<title>Lama Hub</title>
+</head>
+<body data-view="apps">
+  <header class="top">
+    <a href="#/" class="brand"><img src="icons/icon.svg" alt="" width="26" height="26"> Lama Hub</a>
+  </header>
+  <main id="view"><p class="dim">Loading…</p></main>
+  <nav class="tabbar">
+    <a href="#/" data-tab="apps"><span aria-hidden="true">▦</span>Apps</a>
+    <a href="#/dev" data-tab="dev"><span aria-hidden="true">◉</span>Dev</a>
+    <a href="#/settings" data-tab="settings"><span aria-hidden="true">⚙</span>Settings</a>
+  </nav>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

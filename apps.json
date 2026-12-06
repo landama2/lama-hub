@@ -1,0 +1,22 @@
+[
+  {
+    "id": "card-wallet",
+    "name": "Card Wallet",
+    "description": "Loyalty cards, passes and receipts with barcode scanning and OCR.",
+    "url": "https://landama2.github.io/card_wallet/",
+    "repo": "landama2/card_wallet",
+    "icon": "https://landama2.github.io/card_wallet/icon-192.png",
+    "color": "#3b6fd8",
+    "tags": ["utility"]
+  },
+  {
+    "id": "touchline",
+    "name": "Touchline",
+    "description": "Football management in the English leagues.",
+    "url": "https://landama2.github.io/touchdown/",
+    "repo": "landama2/touchdown",
+    "icon": "https://landama2.github.io/touchdown/icons/icon-192.png",
+    "color": "#2a6b3e",
+    "tags": ["game"]
+  }
+]
